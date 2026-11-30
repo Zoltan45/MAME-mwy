@@ -105,7 +105,7 @@ Please see COPYING for more details.
 What is MAME-mwy?
 =============
 
-MAME-mwy is a slightly modified version of MAME that includes support for the games Mortal Kombat II +, Ultimate Mortal Kombat 3 +, Ultimate Mortal Kombat 3 Wavenet, Ultimate Mortal Kombat 3 Wavenet with Kano Transformations, and NBA JAM TE Rewind.
+MAME-mwy is a slightly modified version of MAME that includes support for the games Mortal Kombat II +, Ultimate Mortal Kombat 3 +, Ultimate Mortal Kombat 3 Wavenet, Ultimate Mortal Kombat 3 Wavenet with Kano Transformations, Open Ice InCompletE, and NBA JAM TE Rewind.
 
 
 How to compile a Mortal Kombat only build?
@@ -114,7 +114,7 @@ How to compile a Mortal Kombat only build?
 Follow the tips above and use the command
 
 ```
-make SOURCES=midway/midtunit.cpp,midway/midwunit.cpp
+make SOURCES=williams/midtunit.cpp,williams/midwunit.cpp
 ```
 
 for a Midway Mortal Kombat (T-unit and Wolf unit) only build.
