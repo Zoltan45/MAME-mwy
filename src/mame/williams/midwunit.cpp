@@ -1249,14 +1249,16 @@ ROM_END
 
 ROM_START( openiceice )
 	ROM_REGION16_LE( 0x1000000, "dcs", ROMREGION_ERASEFF )   // sound data
-	ROM_LOAD16_BYTE( "open_ice_l1.2.u2", 0x000000, 0x100000, CRC(8adb5aab) SHA1(4c25bc051c90947f3366f83ac5ca8dc78e26b8a4) ) // This one labeled as L1.2
+	ROM_LOAD16_BYTE( "open_ice_ice.u2", 0x000000, 0x100000, CRC(8a2834a9) SHA1(9051f1cda982e7542fed8bfbbc230179aee3340b) )
 	ROM_LOAD16_BYTE( "open_ice_l1.u3",   0x200000, 0x100000, CRC(11c61ad6) SHA1(324621d6b486399b6d5ede1fed39d4e448cdeb32) ) // This one labeled as L1
 	ROM_LOAD16_BYTE( "open_ice_l1.u4",   0x400000, 0x100000, CRC(04279290) SHA1(daf1e57137ae1c3434194054e69809bfe3ed1fc3) ) // This one labeled as L1
 	ROM_LOAD16_BYTE( "open_ice_l1.u5",   0x600000, 0x100000, CRC(e90ad61f) SHA1(59eeabcae7e0e70cdb4472cde64b8a28b07ede98) ) // This one labeled as L1
 
+	ROM_LOAD16_BYTE( "open_ice_ice.u6", 0x800000, 0x100000, CRC(6cdd7bf5) SHA1(78500b559e25e6ee615794e6d26640ce9f995f4f) )
+
 	ROM_REGION16_LE( 0x100000, "maincpu", 0 )   // 34010 code
-	ROM_LOAD16_BYTE( "open_ice_ice.u54", 0x00000, 0x80000, CRC(f8b2cb71) SHA1(5e124b07255058ad32223ae2436c111d36a45e15) )
-	ROM_LOAD16_BYTE( "open_ice_ice.u63", 0x00001, 0x80000, CRC(b79787da) SHA1(79c3c427536f3de45dd2100833c4f9762cbdf653) )
+	ROM_LOAD16_BYTE( "open_ice_ice.u54", 0x00000, 0x80000, CRC(40018086) SHA1(459cb5e333ca0afdde028d00053afbf3179a2212) )
+	ROM_LOAD16_BYTE( "open_ice_ice.u63", 0x00001, 0x80000, CRC(f8b10d95) SHA1(89e74b24c7c908f1aa5db6a463f3f7282bb9f3de) )
 
 	ROM_REGION( 0x2000000, "video", 0 )
 	ROM_LOAD32_BYTE( "open_ice_l1.2.u133", 0x0000000, 0x100000, CRC(8a81605c) SHA1(cf397b8da242566b21579b90528857ccd2f93141) ) // These 4 are labeled as L1.2
@@ -1279,10 +1281,10 @@ ROM_START( openiceice )
 	ROM_LOAD32_BYTE( "open_ice_l1.2.u119", 0x0c00002, 0x100000, CRC(948b9b27) SHA1(62d031410f491d557e27ba055d3db9d36d5a153c) )
 	ROM_LOAD32_BYTE( "open_ice_l1.2.u118", 0x0c00003, 0x100000, CRC(9eaaf93e) SHA1(56bd881df5282f659ac68ace960a3b085c13dd9d) )
 
-	ROM_LOAD32_BYTE( "open_ice_ice.u117", 0x1000000, 0x100000, CRC(e1ce3e51) SHA1(6ea5feda792869e86e4c008a9019fd671150c030) )
-	ROM_LOAD32_BYTE( "open_ice_ice.u116", 0x1000001, 0x100000, CRC(402e9145) SHA1(ec3a10cf425aeaa568d6249ea1846fbee4e24f30) )
-	ROM_LOAD32_BYTE( "open_ice_ice.u115", 0x1000002, 0x100000, CRC(6a96228e) SHA1(83523fafe0b2e1fa678732f0351bd1d70f39ebc8) )
-	ROM_LOAD32_BYTE( "open_ice_ice.u114", 0x1000003, 0x100000, CRC(c84776d0) SHA1(828578f8904a121ce0c0c7b527af42f46075296b) )
+	ROM_LOAD32_BYTE( "open_ice_ice.u117", 0x1000000, 0x100000, CRC(f7c076b0) SHA1(981c988273fa1b50105614ec1f60d2779852937b) )
+	ROM_LOAD32_BYTE( "open_ice_ice.u116", 0x1000001, 0x100000, CRC(617ca40d) SHA1(cd0907e4394794bc76f7e312cfb86be48bcd7bf1) )
+	ROM_LOAD32_BYTE( "open_ice_ice.u115", 0x1000002, 0x100000, CRC(6f5f3e13) SHA1(6e169422d4c33e7e173f35c67fbd1de1a3bbedc3) )
+	ROM_LOAD32_BYTE( "open_ice_ice.u114", 0x1000003, 0x100000, CRC(bacd2bc5) SHA1(3ae7e8cbbdd173b99c6b3cea8fc97eb675a37e6a) )
 ROM_END
 
 
@@ -2008,7 +2010,7 @@ GAME( 1995, wwfmaniap,   wwfmania, wunit_picsim, wwfmania, midwunit_state, init_
 GAME( 1995, openice,     0,        wunit_picsim, openice,  midwunit_state, init_openice,  ROT0, "Midway", "NHL Open Ice: 2 on 2 Challenge (rev 1.21)", MACHINE_SUPPORTS_SAVE )
 GAME( 1995, openicea,    openice,  wunit_picsim, openice,  midwunit_state, init_openice,  ROT0, "Midway", "NHL Open Ice: 2 on 2 Challenge (rev 1.2A)", MACHINE_SUPPORTS_SAVE )
 
-GAME( 2026, openiceice,  0,        wunit_picsim, openice,  midwunit_state, init_openice,  ROT0, "hack", "NHL Open Ice: 2 on 2 Challenge InCompletE", MACHINE_SUPPORTS_SAVE )
+GAME( 2026, openiceice,  0,        wunit_picsim, openice,  midwunit_state, init_openice,  ROT0, "hack", "NHL Open Ice: 2 on 2 Challenge InCompletE (rev 1.4)", MACHINE_SUPPORTS_SAVE )
 
 
 GAME( 1996, nbahangt,    0,        wunit_picemu, nbahangt, midwunit_state, init_nbahangt, ROT0, "Midway", "NBA Hangtime (ver L1.3 10/10/96)", MACHINE_SUPPORTS_SAVE )
